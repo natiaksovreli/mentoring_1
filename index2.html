@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><html-form-assignmen></html-form-assignmen></title>
+</head>
+<body>
+    <h1>Job Aplication Form</h1>
+    <form method="post">
+        <!--for personal details-->
+        <fieldset>
+            <legend>Personal Details</legend>
+            <label for="name">Full Name:</label>
+            <input type="text" name="full-name" id="name" placeholder="enter full name"> 
+            <br>
+            <label for="email">Email:</label>
+            <input type="email" name="email" id="email" placeholder="enter email"> 
+            <br>
+            <label for="tel">Phone Number:</label>
+            <input type="tel" placeholder="+995 555-00-00">
+        </fieldset>
+         <!--job details starts here-->
+        <fieldset>
+            <legend>Job Details</legend>
+            <label for="position">Position Applied For:</label>
+            <select name="details" id="position">
+                <option value="job">Frontend Dev.</option>
+                <option value="job">Backend Dev.</option>
+                <option value="job">Fullstak Dev.</option>
+            </select> <br>
+            <legend>Experience Level:</legend>
+            <input type="radio" id="junior" name="job" value="jinior">
+            <label for="junior">Junior</label>
+            <input type="radio" id="mid-level" name="job" value="mid-level">
+            <label for="mid-level">Mid-Level</label>
+            <input type="radio" id="senior" name="job" value="senior">
+            <label for="senior">Senior</label>
+        </fieldset>
+        <!--skills-->
+        <fieldset>
+            <legend>Skills</legend>
+            <input type="checkbox" name="html" id="html">
+            <label for="html">HTML</label>
+            <input type="checkbox" name="css" id="css">
+            <label for="css">CSS</label>
+            <input type="checkbox" name="js" id="js">
+            <label for="js">JS</label>
+            <input type="checkbox" name="python" id="python">
+            <label for="python">Python</label>
+            <input type="checkbox" name="react" id="react">
+            <label for="react">React</label>
+        </fieldset>
+         <br>
+        <label for="pdfupload">Upload PDF:</label>
+        <input type="file" id="pdfupload" name="pdfupload/pdf"> 
+        <br>
+        <textarea name="comment" id="comment" placeholder="tell us about you..." rows="5"></textarea> <br>
+        <button type="submit" value="ApplyNow">Send Aplication</button> 
+        <br>
+        <p>Terms and Conditions:</p>
+        <input type="checkbox" name="termsandconditions" id="checkbox">
+        <label for="checkbox">I have read terms and conditions and I agree</label>
+    </form>
+</body>
+</html>
